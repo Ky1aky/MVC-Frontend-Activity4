@@ -57,3 +57,11 @@ h1 {
 p {
     line-height: 1.8;
 }
+
+body {
+    background-color: #f4f6f9;
+}
+
+table td {
+    vertical-align: middle;
+}
